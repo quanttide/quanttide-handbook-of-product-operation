@@ -13,3 +13,4 @@
 ### 新增
 
 - 仓库初始化：README、index、myst 配置与许可
+- 新增 users/index.md「用户运营标准动作」：记一句、写一条、连一次、结一次四步 SOP
